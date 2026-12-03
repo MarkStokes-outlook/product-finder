@@ -1,0 +1,7 @@
+{
+  "id": "EPIC-106",
+  "title": "Give Product Finder a recognisable visual identity",
+  "description": "People can recognise Product Finder as the same product when they move between the app and Discord. Its identity feels appropriate for finding and tracking products, and its server icon is easy to pick out at sidebar size.",
+  "feature_ids": [],
+  "status": "planned"
+}

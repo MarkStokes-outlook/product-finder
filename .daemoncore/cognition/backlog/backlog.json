@@ -6,7 +6,8 @@
     { "id": "EPIC-102", "title": "Authentik/OIDC authentication backend", "status": "planned", "phase": 2 },
     { "id": "EPIC-103", "title": "User-owned data & authorization", "status": "planned", "phase": 3 },
     { "id": "EPIC-104", "title": "Public homepage & search experience", "status": "planned", "phase": 4 },
-    { "id": "EPIC-105", "title": "Project sharing, invites & cloning", "status": "planned", "phase": 5 }
+    { "id": "EPIC-105", "title": "Project sharing, invites & cloning", "status": "planned", "phase": 5 },
+    { "id": "EPIC-106", "title": "Give Product Finder a recognisable visual identity", "status": "planned" }
   ],
   "features": [
     { "id": "FEATURE-1000", "epic_id": "EPIC-100", "title": "Global products table (drop item_id, keep market fields)", "status": "done", "phase": "pre-3" },
